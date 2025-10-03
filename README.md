@@ -15,8 +15,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- ✨ My name is Wei Dai (戴威). I’m  a PhD student at Tsinghua University, major in artificial intelligence.
-- ✨ Undergraduate students from Xidian University and Heriot-watt University, major in electronic engineering.
+- ✨ My name is Wei Dai (戴威). I’m  a PhD student at Tsinghua University (Specifically at TBSI), major in artificial intelligence.
+- ✨ Undergraduate student from Xidian University and Heriot-watt University, major in electronic engineering.
  
 
 ## ⚡ Field:
